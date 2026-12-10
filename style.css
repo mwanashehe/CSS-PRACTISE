@@ -1,0 +1,21 @@
+#practise {
+  color: rgb(16, 17, 16);
+  text-align: center;
+}
+.name {
+  color: rgb(0, 0, 0);
+}
+#age-label {
+  color: rgb(0, 0, 0);
+}
+input {
+  color: rgb(0, 143, 138);
+}
+div {
+  margin-bottom: 20px;
+  padding: 10px;
+}
+label {
+  display: inline-block;
+  width: 100px;
+}
